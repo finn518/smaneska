@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Larangan Bagi Murid</title>
+    @vite('resources/css/larangan.css')
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="header-wrapper">
+    <header class="navbar">
+        <div class="logo">
+            <img src="{{ asset('images/image.png') }}" alt="Logo" />
+            <span>SMAN 1 KARANGAN</span>
+        </div>
+        <nav class="nav-links">
+            <a href="{{ route('home') }}" class="active">Home</a>
+            <a href="{{ route('list-pelanggaran') }}">List Pelanggaran</a>
+            <a href="{{ route('rekapitulasi') }}">Rekap Pelanggaran</a>
+            <a href="{{ route('info') }}">Info ▾</a>
+            <a href="{{ route('contact') }}">Contact</a>
+        </nav>
+    </header>
+</div>
+<div class="rules-section">
+    <div class="rule-card">
+        <h3>LARANGAN BAGI MURID</h3>
+        <ol>
+            <li>Meninggalkan kelas/sekolah tanpa izin.</li>
+            <li>Melakukan kegiatan yang bertentangan dengan norma susila, norma hukum, agama, dan masyarakat.</li>
+            <li>Membawa barang di luar kebutuhan belajar (dan alat komunikasi). Apabila tetap membawa segala resiko kehilangan dan kerusakan menjadi tanggung jawab pribadi.</li>
+            <li>Membawa kendaraan bermotor ke sekolah tanpa memakai helm dan tanpa kelengkapan standar kendaraan.</li>
+            <li>Membuat dan menyebarkan video, foto, konten yang berbau pornografi dan pornoaksi.</li>
+            <li>Membuat dan menyebarkan video, foto, konten yang berbau bullying.</li>
+            <li>Membuat dan menyebarkan berita bohong (hoax).</li>
+            <li>Memakai jaket selain jas almamater di lingkungan sekolah.</li>
+            <li>Memakai topi selain topi sekolah.</li>
+            <li>Memodifikasi seragam olahraga dari sekolah (crop top dan modifikasi lainnya).</li>
+            <li>Memakai sandal di lingkungan sekolah di luar jadwal kegiatan sholat.</li>
+            <li>Memakai seragam olahraga pada saat Kegiatan Belajar Mengajar selain mata pelajaran PJOK.</li>
+            <li>Nongkrong di tempat parkir.</li>
+            <li>
+                Membawa, menggunakan dan mengedarkan:
+                <ul style="list-style-type: disc; padding-left: 20px;">
+                    <li>Rokok</li>
+                    <li>Narkoba dan zat psikotropika lainnya</li>
+                    <li>Minuman keras dan sejenisnya yang memabukkan</li>
+                    <li>Senjata tajam</li>
+                    <li>Serta barang lain yang tidak berhubungan dengan kegiatan sekolah</li>
+                </ul>
+            </li>
+            <li>Melakukan intimidasi (fisik dan psikis), bullying, dan SARA.</li>
+            <li>Merusak sarana dan prasarana sekolah.</li>
+            <li>Memarkir sepeda/motor tidak pada tempatnya.</li>
+        </ol>
+    </div>
+</div>
+
+</body>
+</html>
